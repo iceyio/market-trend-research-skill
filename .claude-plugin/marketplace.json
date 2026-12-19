@@ -3,8 +3,8 @@
   "name": "market-trend-research-skill",
   "description": "Source-traceable multi-agent market research skill for software and tech founders, indie hackers, and PM/engineers.",
   "owner": {
-    "name": "isaiah76",
-    "url": "https://github.com/isaiah76"
+    "name": "iceyio",
+    "url": "https://github.com/iceyio"
   },
   "plugins": [
     {
@@ -14,11 +14,11 @@
       "source": "./",
       "category": "productivity",
       "author": {
-        "name": "isaiah76",
-        "url": "https://github.com/isaiah76"
+        "name": "iceyio",
+        "url": "https://github.com/iceyio"
       },
-      "homepage": "https://github.com/isaiah76/market-trend-research-skill",
-      "repository": "https://github.com/isaiah76/market-trend-research-skill",
+      "homepage": "https://github.com/iceyio/market-trend-research-skill",
+      "repository": "https://github.com/iceyio/market-trend-research-skill",
       "license": "MIT",
       "keywords": [
         "market-research",

@@ -3,11 +3,11 @@
   "version": "0.1.0",
   "description": "Source-traceable multi-agent B2B/B2C software and tech market research skill with adversarial verification, SEO-mill denylist and citation-laundering checks, 3-tier recency enforcement, and deterministic TAM/SAM/SOM math.",
   "author": {
-    "name": "isaiah76",
-    "url": "https://github.com/isaiah76"
+    "name": "iceyio",
+    "url": "https://github.com/iceyio"
   },
-  "homepage": "https://github.com/isaiah76/market-trend-research-skill",
-  "repository": "https://github.com/isaiah76/market-trend-research-skill",
+  "homepage": "https://github.com/iceyio/market-trend-research-skill",
+  "repository": "https://github.com/iceyio/market-trend-research-skill",
   "license": "MIT",
   "icon": "./assets/icon.png",
   "keywords": [

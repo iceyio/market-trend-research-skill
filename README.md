@@ -19,14 +19,14 @@ Requires **Python ≥ 3.10**.
 ### Claude Code Plugin
 
 ```text
-/plugin marketplace add isaiah76/market-trend-research-skill
+/plugin marketplace add iceyio/market-trend-research-skill
 /plugin install market-research@market-trend-research-skill
 ```
 
 ### Antigravity Plugin
 
 ```bash
-agy plugin install https://github.com/isaiah76/market-trend-research-skill
+agy plugin install https://github.com/iceyio/market-trend-research-skill
 ```
 
 Or install from a local directory with `agy plugin install ./market-trend-research-skill`, or copy into workspace scope at `.agents/plugins/market-research`.
@@ -34,7 +34,7 @@ Or install from a local directory with `agy plugin install ./market-trend-resear
 ### Via Npx
 
 ```bash
-npx skills add isaiah76/market-trend-research-skill --skill market-research
+npx skills add iceyio/market-trend-research-skill --skill market-research
 ```
 
 ---

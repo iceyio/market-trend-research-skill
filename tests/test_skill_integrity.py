@@ -101,7 +101,7 @@ class TestSkillIntegrity(unittest.TestCase):
         marketplace = json.loads((REPO_ROOT / ".claude-plugin" / "marketplace.json").read_text(encoding="utf-8"))
         agy_plugin = json.loads((REPO_ROOT / ".antigravity-plugin" / "plugin.json").read_text(encoding="utf-8"))
 
-        expected_repo = "https://github.com/isaiah76/market-trend-research-skill"
+        expected_repo = "https://github.com/iceyio/market-trend-research-skill"
         self.assertEqual(claude_plugin["name"], "market-research")
         self.assertEqual(claude_plugin["version"], skill_version)
         self.assertEqual(claude_plugin["license"], "MIT")
